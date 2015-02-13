@@ -38,6 +38,7 @@ under construction. more to come by next week.
 One odd naming convention suggested by the Google Recommendation is that of the format : 
 
 ```name-type.filetype```
+
 ```name-type_test.filetype```
 
 so an example : 
