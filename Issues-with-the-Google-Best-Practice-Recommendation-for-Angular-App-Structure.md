@@ -55,8 +55,13 @@ Someone with background in a language that uses snake case may at first focus on
 
 Based on this, I think a dot based separation of the SUB TYPES, is more natural: 
 
+```
 app.controller.js
+```
+
+```
 app.controller.test.js
+```
 
 now the file feels like it has multiple subtypes. which it does. and the first thing before the first dot is the name. 
 
