@@ -78,7 +78,7 @@ I see a *Route* as an additional Angular Component which can and should be encap
 Basically saying "define all your routes in app.js". Like so : 
 
 ```js
-angular.module('modular', ['ngRoute'])
+angular.module('modular', ['ngRoute']) // a module definition
 .config(['$routeProvider', function($routeProvider) {
   $routeProvider
     .when('/', {
@@ -97,7 +97,7 @@ The proposed alternative to this is creating a directory for each route, and at 
 Standalone Route defined alone in main/index.js: 
 
 ```js
-angular.module('modular')
+angular.module('modular') // not a module definition
 .config(['$routeProvider', function($routeProvider) {
   $routeProvider
     .when('/', {
@@ -110,7 +110,7 @@ angular.module('modular')
 Standalone Route defined alone in login/index.js: 
 
 ```js
-angular.module('modular')
+angular.module('modular') // not a module definition
 .config(['$routeProvider', function($routeProvider) {
   $routeProvider
     .when('/login', {
