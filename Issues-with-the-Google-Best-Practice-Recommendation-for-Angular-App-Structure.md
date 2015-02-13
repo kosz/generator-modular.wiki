@@ -58,7 +58,7 @@ app-controller_test.js
 
 Someone with background in a language that uses snake case may at first focus on the controller_test portion, and at first perceive that as the NAME . Someone with a background in dash-cased languages would instead see app-controller as the name. In reality however : app is the name, controller is the angular object type, test describes the type of content, and .js describes the file type. 
 
-Based on this, I think a dot based separation of the SUB TYPES, is more natural: 
+Based on this, a different approach which i've seen in various projects, starting with generator-angular-fullstack is more natural: 
 
 ```
 app.controller.js
