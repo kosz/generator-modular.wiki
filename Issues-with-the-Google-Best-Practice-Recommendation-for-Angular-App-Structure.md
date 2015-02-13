@@ -128,3 +128,16 @@ login/login.controller.js
 login/login.controller.spec.js
 login/login-form.directive.js  ( or login/login-form/login-form.directive.js )
 login/login-form.directive.spec.js ( login/login-form/login-form.directive.spec.js )
+
+
+## 4) The mixed components directory
+
+The Google Recommendation, suggests throwing any type of base level component in the components directory. I feel that in a very large project this can cause confusion, especially for new additions to teams working on such large projects. The alternative suggestion for this is to split components by type, but maintain multiple file types relevant to a component, within the component directory. 
+
+## 5) Ambiguity regarding how modules should be used. 
+
+I cannot find a clear recommendation here on the Google Recommendation spec, but I normally see an Angular Project, as ONE module and never more than ONE module. 
+
+If I feel the need to separate some services and a directive in their own module, for reusing purpose, that's the point where I create a new project, drop those components into the new project, then import that project's module into my project ( and any other projects that I may want to reuse my now : REUSABLE STANDALONE MODULE in )
+
+Having multiple modules per project code base, does not allow to easily share that module amongst projects, nor for example, making ONE module open source, while keeping your project private, with minimum ease. 
