@@ -35,15 +35,21 @@ under construction. more to come by next week.
 
 ## 2) File Naming conventions
 
-One odd naming convention suggested by the Google Recommendation is that of the format : 
+The convention suggested by the Google Recommendation is that of the format : 
 
-```name-type.filetype```
+```
+name-type.filetype
+```
 
-```name-type_test.filetype```
+```
+name-type_test.filetype
+```
 
 so an example : 
 
-```app-controller_test.js```
+```
+app-controller_test.js
+```
 
 Someone with background in a language that uses snake case may at first focus on the controller_test portion, and at first perceive that as the NAME . Someone with a background in dash-cased languages would instead see app-controller as the name. In reality however : app is the name, controller is the angular object type, test describes the type of content, and .js describes the file type. 
 
