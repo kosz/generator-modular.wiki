@@ -30,3 +30,86 @@ Based on this, we would actually split things into 3 different places:
   </body>
 </html>
 ```
+
+under construction. more to come by next week.
+
+## 2) File Naming conventions
+
+One odd naming convention suggested by the Google Recommendation is that of the format : 
+
+```name-type.filetype```
+```name-type_test.filetype```
+
+so an example : 
+
+```app-controller_test.js```
+
+Someone with background in a language that uses snake case may at first focus on the controller_test portion, and at first perceive that as the NAME . Someone with a background in dash-cased languages would instead see app-controller as the name. In reality however : app is the name, controller is the angular object type, test describes the type of content, and .js describes the file type. 
+
+Based on this, I think a dot based separation of the SUB TYPES, is more natural: 
+
+app.controller.js
+app.controller.test.js
+
+now the file feels like it has multiple subtypes. which it does. and the first thing before the first dot is the name. 
+
+## 3) The lack of clarity regarding route modularity
+
+Based on what I've read, the Google Recommendation seems to be a bit ambiguous on the matter of route modularity. It never talks about it really, and it seems like the concept of a Route is not something clearly ironed out. 
+
+I see a *Route* as an additional Angular Component which can and should be encapsulated in it's own directory, not only with it's files ( controller, html, subcomponents ) but also with it's route definition ( index.js or main.js ). This is a pattern i've seen in a few places, I myself picked it up from https://github.com/DaftMonk/generator-angular-fullstack, and I've been in awe of it ever since. 
+
+
+###### Quoting the Google Recommendation
+> app.js                                top-level configuration, route def’ns for the app
+
+Basically saying "define all your routes in app.js". Like so : 
+
+```js
+angular.module('modular', ['ngRoute']).config(['$routeProvider', function($routeProvider) {
+  $routeProvider
+    .when('/', {
+      templateUrl: '/main/main.html',
+      controller: 'mainCtrl'
+    })
+    .when('/login', {
+      templateUrl: '/login/login.html',
+      controller: 'login'
+    }) // etc 
+});
+```
+
+The proposed alternative to this is creating a directory for each route, and at the base level of that directory, having a index.js file, which configures only THAT route : 
+
+Standalone Route defined alone in main/index.js: 
+
+```js
+angular.module('modular').config(['$routeProvider', function($routeProvider) {
+  $routeProvider
+    .when('/', {
+      templateUrl: '/main/main.html',
+      controller: 'mainCtrl'
+    });
+});
+```
+
+Standalone Route defined alone in login/index.js: 
+
+```js
+angular.module('modular').config(['$routeProvider', function($routeProvider) {
+  $routeProvider
+    .when('/login', {
+      templateUrl: '/login/login.html',
+      controller: 'loginCtrl'
+    });
+});
+```
+
+This directory would encapsulate all files relevant to the route, the route template, controller, definition and any subcomponents:  
+login/
+login/index.js
+login/login.html
+login/login.controller.js
+login/login.controller.spec.js
+login/login-form.directive.js  ( or login/login-form/login-form.directive.js )
+login/login-form.directive.spec.js ( login/login-form/login-form.directive.spec.js )
