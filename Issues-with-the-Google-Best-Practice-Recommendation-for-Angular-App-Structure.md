@@ -33,7 +33,10 @@ Based on this, we would actually split things into 3 different places:
 </html>
 ```
 
-under construction. more to come by next week.
+- the main route ( encapsulated in it's own "component" directory, which also contains all it's other sub components ) 
+- the app directory ( where the module is defined, and space is left for future large config files, global constants, and other root level/module/setup related things that we may want to separate from the root directory )
+
+![Modular Recommendation](https://raw.githubusercontent.com/kosz/angular-webapp-demo-app/master/modular.png)
 
 ## 2) File Naming conventions
 
