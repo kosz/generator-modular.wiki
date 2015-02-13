@@ -136,6 +136,8 @@ login/login-form.directive.spec.js ( login/login-form/login-form.directive.spec.
 
 The Google Recommendation, suggests throwing any type of base level component in the components directory. I feel that in a very large project this can cause confusion, especially for new additions to teams working on such large projects. The alternative suggestion for this is to split components by type, but maintain multiple file types relevant to a component, within the component directory. 
 
+![Modular Recommendation](https://raw.githubusercontent.com/kosz/angular-webapp-demo-app/master/modular.png)
+
 ## 5) Ambiguity regarding how modules should be used. 
 
 I cannot find a clear recommendation here on the Google Recommendation spec, but I normally see an Angular Project, as ONE module and never more than ONE module. 
