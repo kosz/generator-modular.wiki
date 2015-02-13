@@ -126,6 +126,7 @@ angular.module('modular') // not a module definition
 ```
 
 This directory would encapsulate all files relevant to the route, the route template, controller, definition and any subcomponents:  
+```
 login/
 login/index.js
 login/login.html
@@ -133,6 +134,7 @@ login/login.controller.js
 login/login.controller.spec.js
 login/login-form.directive.js  ( or login/login-form/login-form.directive.js )
 login/login-form.directive.spec.js ( login/login-form/login-form.directive.spec.js )
+```
 
 
 ## 4) The mixed components directory
