@@ -1,3 +1,5 @@
+> This document is written as an extension of https://github.com/kosz/generator-modular/issues/2, proposing a few enhancements to Google's Best Practice Recommendation for Angular App Structure : https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/mobilebasic?pli=1
+
 ### 1) The way Google Recommendation sees the project root 
 
 ###### Quoting the Google Recommendation
