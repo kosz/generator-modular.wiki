@@ -43,3 +43,9 @@ past this point the module looks like the a regular webapp :
     │   │   ├── colors                         - A filter example
     │   │   │   ├── colors.filter.js           - 
     │   │   │   ├── colors.filter.spec.js      - 
+
+## Distribution Structure
+
+A dist folder is created with a demo version of the Module. This dist folder contains a root level index.html, and a few directories : scripts, styles, fonts, images. The scripts and styles folders contain vendor and app css/js, where all the project files are concatenated and minified. 
+
+The dist folder of a Module project is still in it's early stages. What's missing, is a dist version with no demo, so that demo code is not imported into other projects. 
