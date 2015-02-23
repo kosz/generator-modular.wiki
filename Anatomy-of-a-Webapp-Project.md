@@ -1,7 +1,7 @@
 A Webapp project is meant to be deployed as a Web application/Web page. 
 
 
-Project Structure
+## Project Structure
 
     ├── src
     │   ├── app                                - App configuration files go here
@@ -47,3 +47,7 @@ Child "features" are Angular Feature Objects, that belong only to one other Feat
 All feature type directories are optional. Meaning, if the webapp has no base level filters, there is no reason to have a filter directory. 
 
 For more information on project file structure please see (this)[https://github.com/kosz/generator-modular/wiki/Issues-with-the-Google-Best-Practice-Recommendation-for-Angular-App-Structure]. Modular uses a slightly modified version of the Google Best Practice Recommendation for Angular App Structure. 
+
+## Distribution Structure
+
+A dist folder is created with a production version of the Webapp. This dist folder contains a root level index.html, and a few directories : scripts, styles, fonts, images. The scripts and styles folders contain vendor and app css/js, where all the project files are concatenated and minified. 
