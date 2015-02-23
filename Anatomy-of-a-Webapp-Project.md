@@ -35,7 +35,11 @@ Project Structure
     │   │   │   ├── resizer.service.js         - 
     │   │   │   ├── resizer.service.spec.js    - 
     │   ├── filters                            - Shared Filters feature directories go here.
-    │   │   ├── colors                         - A service example
+    │   │   ├── colors                         - A filter example
     │   │   │   ├── colors.filter.js           - 
     │   │   │   ├── colors.filter.spec.js      - 
 
+
+Shared "features" are Angular Feature Objects, such as directives, filters, services or the more non standard "route", which are used at the base level of the app or shared amongst other feature objects. 
+
+Child "features" are Angular Feature Objects, that belong only to one other Feature Object, and are therefore encapsulated ( their code directory lives inside the code directory of : ) their parent Feature Object ( example the User service is encapsulated inside the /login route )
