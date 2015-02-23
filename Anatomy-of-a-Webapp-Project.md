@@ -45,3 +45,5 @@ Shared "features" are Angular Feature Objects, such as directives, filters, serv
 Child "features" are Angular Feature Objects, that belong only to one other Feature Object, and are therefore encapsulated ( their code directory lives inside the code directory of : ) their parent Feature Object ( example the User service is encapsulated inside the /login route )
 
 All feature type directories are optional. Meaning, if the webapp has no base level filters, there is no reason to have a filter directory. 
+
+For more information on project file structure please see (this)[https://github.com/kosz/generator-modular/wiki/Issues-with-the-Google-Best-Practice-Recommendation-for-Angular-App-Structure]. Modular uses a slightly modified version of the Google Best Practice Recommendation for Angular App Structure. 
