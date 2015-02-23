@@ -43,3 +43,5 @@ Project Structure
 Shared "features" are Angular Feature Objects, such as directives, filters, services or the more non standard "route", which are used at the base level of the app or shared amongst other feature objects. 
 
 Child "features" are Angular Feature Objects, that belong only to one other Feature Object, and are therefore encapsulated ( their code directory lives inside the code directory of : ) their parent Feature Object ( example the User service is encapsulated inside the /login route )
+
+All feature type directories are optional. Meaning, if the webapp has no base level filters, there is no reason to have a filter directory. 
