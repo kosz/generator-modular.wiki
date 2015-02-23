@@ -1,0 +1,1 @@
+A Module project, is meant to produce a module that is expected to be imported in multiple other applications, and is not expected to be deployed as a standalone Web Application. 
